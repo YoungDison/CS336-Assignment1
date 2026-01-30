@@ -2,7 +2,11 @@
 __pycache__/
 *.py[cod]
 *$py.class
-
+.venv/
+data/
+tokenizer_model/
+example.py
+example.ipynb
 # C extensions
 *.so
 
@@ -13,6 +17,7 @@ develop-eggs/
 dist/
 downloads/
 eggs/
+my_own_test.py
 .eggs/
 lib/
 lib64/
